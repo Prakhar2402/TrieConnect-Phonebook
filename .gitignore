@@ -1,0 +1,24 @@
+# Compiled executables
+*.exe
+
+# Large header-only libraries (users can download these themselves)
+httplib.h
+json.hpp
+
+# OS generated files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# IDE files
+.vscode/
+.idea/
+*.code-workspace
+
+# Object files
+*.o
+*.obj
+
+# Debug files
+*.pdb
+*.ilk
